@@ -77,6 +77,12 @@ create table if not exists public.bookings_orders (
 -- skala penuh, batasi operasi write/delete hanya untuk role terautentikasi.
 -- ============================================================================
 
+grant usage on schema public to anon, authenticated;
+grant all on table public.zones_tables to anon, authenticated;
+grant all on table public.menu_items to anon, authenticated;
+grant all on table public.play_library to anon, authenticated;
+grant all on table public.bookings_orders to anon, authenticated;
+
 alter table public.zones_tables enable row level security;
 alter table public.menu_items enable row level security;
 alter table public.play_library enable row level security;

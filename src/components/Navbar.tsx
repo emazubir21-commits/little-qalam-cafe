@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
-import { BookOpen, Compass, Ticket, CalendarPlus, Menu, X, Sparkles } from 'lucide-react';
+import { BookOpen, Compass, Ticket, CalendarPlus, Menu, X } from 'lucide-react';
 import { cafeService } from '../services/cafeService';
 
 export const Navbar: React.FC = () => {
@@ -20,25 +20,14 @@ export const Navbar: React.FC = () => {
           {/* Brand Logo */}
           <Link
             to="/"
-            className="flex items-center gap-3 group"
+            className="flex items-center gap-3 group shrink-0"
             onClick={() => setMobileOpen(false)}
           >
-            <div className="w-11 h-11 rounded-2xl bg-[#5F7A61] text-[#FDFBF7] flex items-center justify-center shadow-sm group-hover:bg-[#D97757] transition-colors">
-              <BookOpen className="w-5 h-5" />
-            </div>
-            <div>
-              <div className="flex items-center gap-2">
-                <span className="font-bold text-lg sm:text-xl tracking-tight text-[#2D312E]">
-                  Little Qalam
-                </span>
-                <span className="hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-semibold bg-[#E6B325]/25 text-[#2D312E]">
-                  <Sparkles className="w-3 h-3 text-[#D97757]" /> Reading & Play Café
-                </span>
-              </div>
-              <p className="text-xs text-[#2D312E]/70 hidden sm:block">
-                Little Steps, Big Learning — Sip, Read, and Play
-              </p>
-            </div>
+            <img
+              src="/little-qalam-logo.png"
+              alt="Little Qalam Reading & Play Café"
+              className="h-12 sm:h-14 w-auto object-contain transition-transform group-hover:scale-[1.02]"
+            />
           </Link>
 
           {/* Desktop Navigation */}
